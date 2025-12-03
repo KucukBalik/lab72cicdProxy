@@ -14,4 +14,6 @@ public interface GreetingClient {
     @GetMapping("/api/greeting/{name}")
     String call_greet(@PathVariable String name);
 
+
+
 }
